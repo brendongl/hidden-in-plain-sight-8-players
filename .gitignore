@@ -1,0 +1,5 @@
+dump/
+gh/
+__pycache__/
+build/
+*.nsp
