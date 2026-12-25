@@ -4,7 +4,7 @@ An unofficial patch that raises local play in the Nintendo Switch version of **H
 
 ![Eight players on the join screen](docs/shots/join-8.jpg)
 
-> **Not tested with real controllers yet.** Everything below was checked on a real Switch, but with virtual controllers driven by scripts. We did not have eight players available when this was built. If you try it with a full room, please open an issue or post in the GBAtemp thread with what worked and what did not.
+> **Not tested with real controllers yet.** Everything below was checked on a real Switch, but with virtual controllers driven by scripts. We did not have eight players available when this was built. If you try it with a full room, please open an issue or post in [the GBAtemp thread](https://gbatemp.net/threads/hidden-in-plain-sight-8-player-patch-for-switch-testers-wanted.687966/) with what worked and what did not.
 
 ## Please buy the game
 
